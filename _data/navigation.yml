@@ -8,6 +8,10 @@ main:
     description: "Amateur Radio"
     url: /n3bmc/home.html
 
+  - title: "Projects"
+    description: "Tronbyt apps and more"
+    url: /projects/tronbyt/
+
   - title: "Bio"
     description: "About Brian"
     url: /about/

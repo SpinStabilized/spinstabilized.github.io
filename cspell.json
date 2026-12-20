@@ -9,7 +9,7 @@
     "Callsign", "POTA", "Winlink", "NOAA"
   ],
   "ignorePaths": [
-    "_site/**", "vendor/**", "Gemfile.lock", "_pages/stem/*/lib/**"
+    "_site/**", "vendor/**", "Gemfile.lock"
   ],
   "languageSettings": [
     {

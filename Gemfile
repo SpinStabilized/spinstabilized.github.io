@@ -19,6 +19,7 @@ group :jekyll_plugins do
   gem "jekyll-feed", "~> 0.12"
   gem "jekyll-include-cache"
   gem 'jekyll-remote-include', :github => 'netrics/jekyll-remote-include'
+  gem "jekyll-sitemap"
 end
 
 # Adding back in gems that are no longer defaults

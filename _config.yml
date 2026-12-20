@@ -8,7 +8,9 @@ title: SpinStabilized's Home
 subtitle: "My Little Corner of The Web"
 email: bjmclaughlin@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
-  Homepage for SpinStabilized.
+  Brian McLaughlin (N3BMC): space systems engineer, ham radio operator, and
+  maker. Projects, Tronbyt apps, amateur radio notes, and STEM teaching
+  resources.
 domain: spinstabilized.github.io
 repository: "SpinStabilized/spinstabilized.github.io"
 baseurl: "" # the subpath of your site, e.g. /blog
@@ -27,6 +29,7 @@ plugins:
   - jekyll-feed
   - jekyll-include-cache
   - jekyll-remote-include
+  - jekyll-sitemap
 
 # Search Options
 search: true
@@ -78,3 +81,7 @@ author:
     - label: "Bluesky"
       icon: "fab fa-fw fa-bluesky"
       url: "https://bsky.app/profile/spinstabilized1.bsky.social"
+
+# Site Footer
+footer:
+  since: "2023"

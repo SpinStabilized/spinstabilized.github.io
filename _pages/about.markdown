@@ -7,7 +7,7 @@ author_profile: true
 classes: wide
 ---
 
-![image-center](/assets/images/head_shot.jpeg){: .align-center}
+![Brian standing in front of a rocket at JAXA ISAS](/assets/images/head_shot.jpeg){: .align-center}
 
 Brian in front of a rocket at the JAXA ISAS facility in Sagamihara Kanagawa, Japan.
 {: .notice}

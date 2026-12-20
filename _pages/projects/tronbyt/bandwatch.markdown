@@ -1,7 +1,7 @@
 ---
 layout: single
-title: Tronbyt Community Amateur Radio Band Conditions
-subtitle: Information on my Bandwatch app for the Tronbyt.
+title: Tronbyt Community BandWatch App
+subtitle: Information on my BandWatch app for the Tronbyt.
 permalink: /projects/tronbyt/bandwatch/
 toc: true
 toc_sticky: true
