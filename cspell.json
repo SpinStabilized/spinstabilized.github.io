@@ -1,0 +1,25 @@
+{
+  "version": "0.2",
+  "language": "en-US",
+  "words": [
+    "N3BMC", "W3APL", "Tronbyt", "Tidbyt", "pixlet", "Tinkercad",
+    "fldigi", "Spooltenna", "kramdown", "JAXA", "ISAS", "Kanagawa",
+    "Beaglebone", "Cyberinfrastructure", "TDRS", "spinstabilized",
+    "setext", "APRS", "digipeater", "Icom", "EFHW", "Yaesu", "ARRL",
+    "Callsign", "POTA", "Winlink", "NOAA"
+  ],
+  "ignorePaths": [
+    "_site/**", "vendor/**", "Gemfile.lock", "_pages/stem/*/lib/**"
+  ],
+  "languageSettings": [
+    {
+      "languageId": "markdown",
+      "ignoreRegExpList": [
+        "/^---\\r?\\n[\\s\\S]*?\\r?\\n---\\r?\\n/g",
+        "/\\{%[\\s\\S]*?%\\}/g",
+        "/\\{\\{[\\s\\S]*?\\}\\}/g",
+        "/\\{:[^}]*\\}/g"
+      ]
+    }
+  ]
+}

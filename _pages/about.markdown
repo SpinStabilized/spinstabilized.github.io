@@ -14,11 +14,11 @@ Brian in front of a rocket at the JAXA ISAS facility in Sagamihara Kanagawa, Jap
 
 ## Quick Bio
 
-Brian McLaughlin is an engineer by profession and by hobby. Brian earned a 
+Brian McLaughlin is an engineer by profession and by hobby. Brian earned a
 bachelor’s degree in computer science from North Carolina State University
-and a masters of engineering in systems engineering from the University of 
-Maryland. With a solid foundation in software, Brian was initially exposed to 
-more advanced topics in hardware while working on the Hubble Space Telescope 
+and a masters of engineering in systems engineering from the University of
+Maryland. With a solid foundation in software, Brian was initially exposed to
+more advanced topics in hardware while working on the Hubble Space Telescope
 Project. Brian spent 24 years at NASA working across multiple missions now
 successfully in operation. He recently transitioned from NASA to the Johns
 Hopkins Applied Physics Lab.
@@ -28,7 +28,7 @@ as N3BMC and is now President of the APL Amateur Radio Club, [W3APL](https://www
 
 Brian has also written for the _GeekDad_ blog, was the technical editor for
 _Hacking the Raspberry Pi_, and author of the _Beaglebone Black Primer_.
-Brian lives in Maryland with his beautiful wife 
+Brian lives in Maryland with his beautiful wife
 and two awesome kids.
 
 ## Publications
@@ -43,6 +43,7 @@ and two awesome kids.
 - [James Webb Space Telescope](https://webb.nasa.gov/)
 - [Landsat-8](https://www.usgs.gov/landsat-missions/landsat-8)
 - [Joint Polar Satellite System](https://www.nesdis.noaa.gov/about/our-offices/joint-polar-satellite-system-jpss-program-office)
-- [Space Network](https://esc.gsfc.nasa.gov/projects/NSN) - *Now NSN Space Relay*
-- [Near Earth Network](https://esc.gsfc.nasa.gov/projects/NSN) - *Now NSN Direct To Earth*
-- [X-Ray Imaging and Spectometry Mission](https://xrism.isas.jaxa.jp/en/)
+- [Space Network](https://esc.gsfc.nasa.gov/projects/NSN) - _Now NSN Space Relay_
+- [Near Earth Network](https://esc.gsfc.nasa.gov/projects/NSN) - _Now NSN Direct To Earth_
+- [X-Ray Imaging and Spectrometry Mission](https://xrism.isas.jaxa.jp/en/)
+- [Dragonfly Mission](https://science.nasa.gov/mission/dragonfly/)

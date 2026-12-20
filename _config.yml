@@ -33,7 +33,7 @@ search: true
 lunr:
   search_within_pages: true
 
-# Include the "_pages" directory and sub-direcoty
+# Include the "_pages" directory and sub-directory
 include: ["_pages"]
 
 # Layout Default Settings

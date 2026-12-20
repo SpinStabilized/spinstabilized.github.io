@@ -5,6 +5,7 @@ subtitle: Somewhere To Keep All The Links!
 permalink: /n3bmc/bookmarks.html
 author_profile: true
 share: true
+tags: [amateur-radio]
 ---
 
 ## Some Amateur Radio Bookmarks
@@ -24,7 +25,6 @@ A place for me to store some bookmarks so that I can get to them across various 
 
 - [POTA](https://pota.app/#/)
 - [Winlink Wednesday](https://winlinkwednesday.net)
-
 
 ### Space Weather
 

@@ -3,7 +3,7 @@
 # Web Files
 *.html text eol=lf
 *.md text eol=lf
-*.markdown
+*.markdown text eol=lf
 *.css text eol=lf
 *.js text eol=lf
 
@@ -20,8 +20,8 @@
 Gemfile text eol=lf
 Gemfile.lock text eol=lf
 
-# Github specific fies
-LICENCE text eol=lf
+# Github specific files
+LICENSE text eol=lf
 
 # Docker specific files
 Dockerfile text eol=lf

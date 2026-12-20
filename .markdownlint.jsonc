@@ -1,0 +1,19 @@
+// markdownlint configuration for spinstabilized.github.io
+// Rule reference: https://github.com/DavidAnson/markdownlint#rules--aliases
+{
+  // Start from the full default rule set, then turn off individual rules.
+  "default": true,
+
+  // MD034 / no-bare-urls: allow bare URLs in text.
+  "MD034": false,
+
+  // MD013 / line-length: keep the 80-column wrap but skip tables and code.
+  "MD013": false,
+
+  // MD033 / no-inline-html: allow HTML mixed into pages.
+  "MD033": false,
+
+  // MD003 / heading-style: some pages use underlined (setext) headings and
+  // others use # (atx) headings.
+  "MD003": false
+}
