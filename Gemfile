@@ -7,23 +7,21 @@ source "https://rubygems.org"
 #
 # This will help ensure the proper Jekyll version is running.
 # Happy Jekylling!
-gem "jekyll", "~> 4.3.2"
+gem "jekyll", "~> 4.4"
 
 # Add the "Minimal Mistakes" Jekyll theme.
 # gem "minimal-mistakes-jekyll"
-gem "minimal-mistakes-jekyll", :git => "https://github.com/mmistakes/minimal-mistakes.git", :tag => "4.28.0"
+gem "minimal-mistakes-jekyll", :git => "https://github.com/mmistakes/minimal-mistakes.git", :tag => "4.28.1"
 
 # gem "jekyll-include-cache", group: :jekyll_plugins
 # If you have any plugins, put them here!
 group :jekyll_plugins do
-  gem "jekyll-feed", "~> 0.12"
+  gem "jekyll-feed", "~> 0.18"
   gem "jekyll-include-cache"
-  gem 'jekyll-remote-include', :github => 'netrics/jekyll-remote-include'
   gem "jekyll-sitemap"
 end
 
-# Adding back in gems that are no longer defaults
+# Gems that are no longer bundled with Ruby. Jekyll 4.4 already pulls in
+# base64 and csv; these two are still needed by Jekyll and Liquid.
 gem "logger"
-gem "base64"
 gem "bigdecimal"
-gem "csv"

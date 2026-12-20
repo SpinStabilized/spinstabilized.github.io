@@ -1,0 +1,153 @@
+diff --git a/.github/workflows/jekyll.yml b/.github/workflows/jekyll.yml
+index 5205714..ad5f176 100644
+--- a/.github/workflows/jekyll.yml
++++ b/.github/workflows/jekyll.yml
+@@ -32,17 +32,17 @@ jobs:
+     runs-on: ubuntu-latest
+     steps:
+       - name: Checkout
+-        uses: actions/checkout@v4.2.2
++        uses: actions/checkout@v7
+       - name: Setup Ruby
+-        uses: ruby/setup-ruby@v1  # Tip: You can use @v1 instead of pinning the exact SHA string
++        uses: ruby/setup-ruby@v1
+         with:
+-          ruby-version: '4.0.6' 
+-          bundler: 'latest'     # <--- Changed 'byndler' to 'bundler'
+-          bundler-cache: true 
+-          cache-version: 0 
++          ruby-version: '4.0'   # latest 4.0.x release
++          bundler: 'latest'
++          bundler-cache: true
++          cache-version: 0
+       - name: Setup Pages
+         id: pages
+-        uses: actions/configure-pages@v5
++        uses: actions/configure-pages@v6
+       - name: Build with Jekyll
+         # Outputs to the './_site' directory by default
+         run: bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}"
+@@ -50,7 +50,7 @@ jobs:
+           JEKYLL_ENV: production
+       - name: Upload artifact
+         # Automatically uploads an artifact from the './_site' directory by default
+-        uses: actions/upload-pages-artifact@v3.0.1
++        uses: actions/upload-pages-artifact@v5
+ 
+   # Deployment job
+   deploy:
+diff --git a/Gemfile b/Gemfile
+index 708865f..4cd5b1b 100644
+--- a/Gemfile
++++ b/Gemfile
+@@ -7,23 +7,21 @@ source "https://rubygems.org"
+ #
+ # This will help ensure the proper Jekyll version is running.
+ # Happy Jekylling!
+-gem "jekyll", "~> 4.3.2"
++gem "jekyll", "~> 4.4"
+ 
+ # Add the "Minimal Mistakes" Jekyll theme.
+ # gem "minimal-mistakes-jekyll"
+-gem "minimal-mistakes-jekyll", :git => "https://github.com/mmistakes/minimal-mistakes.git", :tag => "4.28.0"
++gem "minimal-mistakes-jekyll", :git => "https://github.com/mmistakes/minimal-mistakes.git", :tag => "4.28.1"
+ 
+ # gem "jekyll-include-cache", group: :jekyll_plugins
+ # If you have any plugins, put them here!
+ group :jekyll_plugins do
+-  gem "jekyll-feed", "~> 0.12"
++  gem "jekyll-feed", "~> 0.18"
+   gem "jekyll-include-cache"
+-  gem 'jekyll-remote-include', :github => 'netrics/jekyll-remote-include'
+   gem "jekyll-sitemap"
+ end
+ 
+-# Adding back in gems that are no longer defaults
++# Gems that are no longer bundled with Ruby. Jekyll 4.4 already pulls in
++# base64 and csv; these two are still needed by Jekyll and Liquid.
+ gem "logger"
+-gem "base64"
+ gem "bigdecimal"
+-gem "csv"
+\ No newline at end of file
+diff --git a/_config.yml b/_config.yml
+index f8cbcb2..df09216 100644
+--- a/_config.yml
++++ b/_config.yml
+@@ -28,7 +28,6 @@ minimal_mistakes_skin: "dark"
+ plugins:
+   - jekyll-feed
+   - jekyll-include-cache
+-  - jekyll-remote-include
+   - jekyll-sitemap
+ 
+ # Search Options
+diff --git a/_plugins/remote_include.rb b/_plugins/remote_include.rb
+new file mode 100644
+index 0000000..4513907
+--- /dev/null
++++ b/_plugins/remote_include.rb
+@@ -0,0 +1,63 @@
++# frozen_string_literal: true
++
++# remote_include: pull a remote text file (such as a project README) into a
++# page at build time.
++#
++#   {% remote_include https://raw.githubusercontent.com/user/repo/main/README.md %}
++#
++# The argument can also be the name of a Liquid variable that holds the URL.
++#
++# Replaces the unmaintained jekyll-remote-include gem. Unlike that gem, this
++# version stops the build when the download fails, instead of quietly putting
++# an error page (like "404: Not Found") into the site.
++
++require "net/http"
++require "uri"
++
++module Jekyll
++  class RemoteIncludeTag < Liquid::Tag
++    MAX_REDIRECTS = 3
++    @cache = {}
++
++    class << self
++      attr_reader :cache
++    end
++
++    def initialize(tag_name, markup, tokens)
++      super
++      @markup = markup.strip
++    end
++
++    def render(context)
++      url = @markup.start_with?("http") ? @markup : context[@markup].to_s.strip
++      raise Errors::FatalException, "remote_include: no URL given (#{@markup.inspect})" if url.empty?
++
++      self.class.cache[url] ||= fetch(url)
++    end
++
++    private
++
++    def fetch(url, redirects_left = MAX_REDIRECTS)
++      uri = URI.parse(url)
++      response = Net::HTTP.start(uri.host, uri.port, use_ssl: uri.scheme == "https",
++                                 open_timeout: 10, read_timeout: 20) do |http|
++        http.get(uri.request_uri)
++      end
++
++      case response
++      when Net::HTTPSuccess
++        response.body.force_encoding(Encoding::UTF_8)
++      when Net::HTTPRedirection
++        raise Errors::FatalException, "remote_include: too many redirects for #{url}" if redirects_left.zero?
++
++        fetch(URI.join(url, response["location"]).to_s, redirects_left - 1)
++      else
++        raise Errors::FatalException, "remote_include: #{url} returned HTTP #{response.code}"
++      end
++    rescue SocketError, Timeout::Error, SystemCallError, OpenSSL::SSL::SSLError => e
++      raise Errors::FatalException, "remote_include: could not fetch #{url} (#{e.class}: #{e.message})"
++    end
++  end
++end
++
++Liquid::Template.register_tag("remote_include", Jekyll::RemoteIncludeTag)
