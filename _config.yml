@@ -38,6 +38,9 @@ lunr:
 # Include the "_pages" directory and sub-directory
 include: ["_pages"]
 
+# Hide tag and category links (there are no archive pages for them)
+show_taxonomy: false
+
 # Layout Default Settings
 defaults:
   # _posts

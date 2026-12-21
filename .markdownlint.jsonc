@@ -7,8 +7,8 @@
   // MD034 / no-bare-urls: allow bare URLs in text.
   "MD034": false,
 
-  // MD013 / line-length: keep the 80-column wrap but skip tables and code.
-  "MD013": false,
+  // MD013 / line-length: wrap at 120 columns but skip tables and code.
+  "MD013": { "line_length": 120, "tables": false, "code_blocks": false },
 
   // MD033 / no-inline-html: allow HTML mixed into pages.
   "MD033": false,
