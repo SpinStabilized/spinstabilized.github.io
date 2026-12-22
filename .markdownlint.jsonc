@@ -15,5 +15,15 @@
 
   // MD003 / heading-style: some pages use underlined (setext) headings and
   // others use # (atx) headings.
-  "MD003": false
+  "MD003": false,
+
+  // MD022 / blanks-around-headings: kramdown attributes like {: #station-a}
+  // have to sit directly under their heading.
+  "MD022": false,
+
+  // MD036 / no-emphasis-as-heading: allow bold text as a small label.
+  "MD036": false,
+
+  // MD051 / link-fragments: markdownlint can't see kramdown heading IDs.
+  "MD051": false
 }

@@ -87,3 +87,10 @@ author:
 # Site Footer
 footer:
   since: "2023"
+
+# Files to leave out of the published site
+exclude:
+  - Makefile
+  - README.md
+  - cspell.json
+  

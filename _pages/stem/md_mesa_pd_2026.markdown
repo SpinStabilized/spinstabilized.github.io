@@ -20,10 +20,10 @@ simulated. The other two are a reference for the wiring and the code.
 
 | Station         | Topic              | Simulates in Tinkercad? |
 |-----------------|--------------------|-------------------------|
-| [A](#station-a) | Button Press       | ✅ Yes                   |
-| [B](#station-b) | Distance Sensor    | ❌ No                    |
-| [C](#station-c) | Temperature Sensor | ❌ No                    |
-| [D](#station-d) | Light Sensor       | ✅ Yes                   |
+| [A](#station-a) | Button Press       | ✅ Yes                  |
+| [B](#station-b) | Distance Sensor    | ❌ No                   |
+| [C](#station-c) | Temperature Sensor | ❌ No                   |
+| [D](#station-d) | Light Sensor       | ✅ Yes                  |
 
 ---
 
@@ -42,7 +42,7 @@ resistor. This is a good introduction to digital input, digital output, and
 **What you'll need:** Arduino Uno, breadboard, pushbutton, LED with a
 current-limiting resistor, piezo buzzer, jumper wires.
 
-[Open Station A in Tinkercad](https://www.tinkercad.com/things/4E7ejJIyPGW-mesatrainingstationa?sharecode=NRqtkEiy30053d-tpsPWYdj8m4H8ySwrY6uLpCkgVCY){:target="_blank" rel="noopener"}
+[Open Station A in Tinkercad][tinkercad-a]{:target="_blank" rel="noopener"}
 
 ---
 
@@ -64,7 +64,7 @@ reference for the wiring and the code.
 **What you'll need:** Arduino Uno, breadboard, HC-SR04 style ultrasonic sensor
 (4 pins), LED with a current-limiting resistor, piezo buzzer, jumper wires.
 
-[Open Station B in Tinkercad](https://www.tinkercad.com/things/kCcnrIdk6CM-mesatrainingstationb?sharecode=W0tSs7DwyZEAOxsiqJC_L2SQYQvp-RvDFBdxpYS8Xh0){:target="_blank" rel="noopener"}
+[Open Station B in Tinkercad][tinkercad-b]{:target="_blank" rel="noopener"}
 
 ---
 
@@ -87,7 +87,7 @@ sensor, red and green LEDs with current-limiting resistors, jumper wires, and
 the `dht` library used by the sketch.
 <!-- TODO: add the exact library name and a link to it here -->
 
-[Open Station C in Tinkercad](https://www.tinkercad.com/things/kVsjMuEN93Q-mesatrainingstationc?sharecode=13cOQyCfcMmUhpe91xxxfTkTHIxSq_ICcpRcPh_EPws){:target="_blank" rel="noopener"}
+[Open Station C in Tinkercad][tinkercad-c]{:target="_blank" rel="noopener"}
 
 ---
 
@@ -110,7 +110,7 @@ minimum and maximum values to match.
 **What you'll need:** Arduino Uno, breadboard, photoresistor (light sensor) with
 a fixed resistor for a voltage divider, small hobby servo, jumper wires.
 
-[Open Station D in Tinkercad](https://www.tinkercad.com/things/932VtjVzPQv-mesatrainingstationd?sharecode=7aRNtE1ilJy0HeeZCW0Unbgyj6snVw35ueYcWcp2TE4){:target="_blank" rel="noopener"}
+[Open Station D in Tinkercad][tinkercad-d]{:target="_blank" rel="noopener"}
 
 ---
 
@@ -182,3 +182,8 @@ pages:
 - [Servo library](https://docs.arduino.cc/libraries/servo/): controls a servo
   motor
 - `Serial` and `delay()`, as in Stations B and C
+
+[tinkercad-a]: https://www.tinkercad.com/things/4E7ejJIyPGW-mesatrainingstationa?sharecode=NRqtkEiy30053d-tpsPWYdj8m4H8ySwrY6uLpCkgVCY
+[tinkercad-b]: https://www.tinkercad.com/things/kCcnrIdk6CM-mesatrainingstationb?sharecode=W0tSs7DwyZEAOxsiqJC_L2SQYQvp-RvDFBdxpYS8Xh0
+[tinkercad-c]: https://www.tinkercad.com/things/kVsjMuEN93Q-mesatrainingstationc?sharecode=13cOQyCfcMmUhpe91xxxfTkTHIxSq_ICcpRcPh_EPws
+[tinkercad-d]: https://www.tinkercad.com/things/932VtjVzPQv-mesatrainingstationd?sharecode=7aRNtE1ilJy0HeeZCW0Unbgyj6snVw35ueYcWcp2TE4

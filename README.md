@@ -29,6 +29,9 @@ JEKYLL_ENV=production bundle exec jekyll build
 Building needs a network connection, because some pages pull in content from other repositories. See
 [Remote READMEs](#remote-readmes).
 
+Run `make` to list shortcuts for these and other common tasks. `make check` runs the linter, the spell checker, and a
+production build, which is worth doing before a push. The linter and spell checker need Node.
+
 ## Layout
 
 | Path                           | Contents                                           |
@@ -43,6 +46,7 @@ Building needs a network connection, because some pages pull in content from oth
 | `.github/workflows/jekyll.yml` | Build and deployment                               |
 | `cspell.json`                  | Spell checker settings and word list               |
 | `.markdownlint.jsonc`          | Markdown linter settings                           |
+| `Makefile`                     | Shortcuts for common tasks                         |
 
 The page at `_pages/stem/md_mesa_pd_2026.markdown` is left out of the menu on purpose. Teachers are given a direct link
 to it.
