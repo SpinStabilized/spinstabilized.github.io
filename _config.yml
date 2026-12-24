@@ -96,4 +96,6 @@ exclude:
   - Makefile
   - README.md
   - cspell.json
-  
+
+# Google Search Support
+google_site_verification: "7yJlzNMjvZjWaLikWctW9keFC5QEBCxO4W1pTPI4G2A"

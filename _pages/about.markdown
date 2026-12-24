@@ -9,21 +9,23 @@ classes: wide
 
 ![Brian standing in front of a rocket at JAXA ISAS](/assets/images/head_shot.jpeg){: .align-center}
 
-Brian in front of a rocket at the JAXA ISAS facility in Sagamihara Kanagawa, Japan. {: .notice}
+<!-- prettier-ignore -->
+Brian in front of a rocket at the JAXA ISAS facility in Sagamihara, Kanagawa, Japan.
+{: .notice}
 
 ## Quick Bio
 
-Brian McLaughlin is an engineer by profession and by hobby. Brian earned a bachelor’s degree in computer science from
-North Carolina State University and a masters of engineering in systems engineering from the University of Maryland.
-With a solid foundation in software, Brian was initially exposed to more advanced topics in hardware while working on
-the Hubble Space Telescope Project. Brian spent 24 years at NASA working across multiple missions now successfully in
-operation. He recently transitioned from NASA to the Johns Hopkins Applied Physics Lab.
+I'm an engineer by profession and by hobby. I earned a bachelor's degree in computer science from North Carolina State
+University and a master of engineering in systems engineering from the University of Maryland. I started out in
+software, and working on the Hubble Space Telescope project gave me my first real exposure to more advanced hardware. I
+spent 24 years at NASA working across multiple missions that are now successfully in operation, and recently moved to
+the Johns Hopkins Applied Physics Lab.
 
-Brian is becoming more and more involved with the Amateur Radio community as N3BMC and is now President of the APL
+I'm getting more and more involved in amateur radio as [N3BMC](/n3bmc/home.html), and I'm currently President of the APL
 Amateur Radio Club, [W3APL](https://www.qrz.com/db/W3APL).
 
-Brian has also written for the _GeekDad_ blog, was the technical editor for _Hacking the Raspberry Pi_, and author of
-the _BeagleBone Black Primer_. Brian lives in Maryland with his beautiful wife and two awesome kids.
+I've also written for the _GeekDad_ blog, was the technical editor for _Hacking the Raspberry Pi_, and am the author of
+the _BeagleBone Black Primer_. I live in Maryland with my beautiful wife and our two awesome kids.
 
 ## Publications
 
