@@ -1,7 +1,7 @@
 # spinstabilized.github.io
 
-Source for my personal site, <https://spinstabilized.github.io>: amateur radio as N3BMC, Tronbyt apps, and STEM teaching
-resources.
+Source for my personal site, <https://spinstabilized.github.io>: amateur radio as N3BMC, fldigi tools,
+Tronbyt apps, and STEM teaching resources.
 
 The site is built with [Jekyll][jekyll] and the [Minimal Mistakes][minimal-mistakes] theme, then deployed to GitHub
 Pages by GitHub Actions.
@@ -17,17 +17,14 @@ bundle install
 bundle exec jekyll serve
 ```
 
-The site is then at <http://localhost:4000>. Pages rebuild when you save them, but changes to `_config.yml` or
-`_plugins` need a restart.
+The site is then at <http://localhost:4000>. Pages rebuild when you save them, but changes to `_config.yml`
+need a restart.
 
 To run the same kind of build that GitHub Actions does:
 
 ```bash
 JEKYLL_ENV=production bundle exec jekyll build
 ```
-
-Building needs a network connection, because some pages pull in content from other repositories. See
-[Remote READMEs](#remote-readmes).
 
 Run `make` to list shortcuts for these and other common tasks. `make check` runs the linter, the spell checker, and a
 production build, which is worth doing before a push. The linter and spell checker need Node.
@@ -40,9 +37,8 @@ production build, which is worth doing before a push. The linter and spell check
 | `_data/navigation.yml`         | Main menu                                          |
 | `_includes/social-share.html`  | Share buttons, overriding the theme's version      |
 | `_pages/`                      | Site pages, including the home page                |
-| `_plugins/remote_include.rb`   | The `remote_include` tag                           |
 | `_posts/`                      | Blog posts, by year and month                      |
-| `assets/images/`               | Images                                             |
+| `assets/images/`               | Images, including the logo and social preview      |
 | `.github/workflows/jekyll.yml` | Build and deployment                               |
 | `cspell.json`                  | Spell checker settings and word list               |
 | `.markdownlint.jsonc`          | Markdown linter settings                           |
@@ -50,18 +46,6 @@ production build, which is worth doing before a push. The linter and spell check
 
 The page at `_pages/stem/md_mesa_pd_2026.markdown` is left out of the menu on purpose. Teachers are given a direct link
 to it.
-
-## Remote READMEs
-
-The Tronbyt app pages show the README from each app's own repository, using a small custom tag:
-
-```liquid
-{% remote_include https://raw.githubusercontent.com/user/repo/main/README.md %}
-```
-
-- READMEs are fetched when the site is built. After changing one, rebuild the site to pick it up.
-- If a README can't be fetched, the build stops with an error and the live site stays as it was.
-- Images in those READMEs need absolute URLs. Relative paths work on GitHub but not on this site.
 
 ## Deployment
 

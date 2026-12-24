@@ -48,8 +48,8 @@ featured_project:
       HF band conditions and space weather at a glance, right on a Tronbyt
       display. Ratings come from N0NBH, and space weather comes from NOAA's
       Space Weather Prediction Center. Now in the Tronbyt community apps.
-    url: "/projects/tronbyt/bandwatch/"
-    btn_label: "Learn More"
+    url: "https://github.com/SpinStabilized/tronbyt-bandwatch"
+    btn_label: "View on GitHub"
     btn_class: "btn--primary"
 ---
 

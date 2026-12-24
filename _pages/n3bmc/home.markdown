@@ -60,6 +60,11 @@ Radios that aren't currently in the operational mix:
 - [Kenwood TS-130S][ts130s] - An inherited classic currently under repair. I'm pretty sure it's the PLL.
 - [Icom IC-746PRO][ic746pro] - Inherited from [WA0CGZ][wa0cgz]'s uncle when he went SK.
 
+## Software
+
+I run [fldigi][fldigi] for most of my digital work, and I've built a few tools around it: macro files, a macro syntax
+checker for VS Code, and a helper called fltools. They're all on my [fldigi Tools page](/projects/fldigi-tools/).
+
 ## Clubs and Community
 
 I'm a member of the [ARRL][arrl], the [Columbia Amateur Radio Association (CARA)][cara], and the [JHU Applied Physics
@@ -84,6 +89,7 @@ experimentation. 73!
 [pota]: https://pota.app/#/
 [clublog]: https://clublog.org/last10_iframe.php?call=N3BMC
 [pota-stats]: https://pota-stats.wd4dan.net/?call=N3BMC
+[fldigi]: http://www.w1hkj.com/
 [ic7300]: https://www.rigpix.com/icom/ic7300.htm
 [ic2200h]: https://www.rigpix.com/icom/ic2200h.htm
 [spooltenna]: https://www.spooltenna.com

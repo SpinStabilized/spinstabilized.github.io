@@ -9,8 +9,8 @@ main:
     url: /n3bmc/home.html
 
   - title: "Projects"
-    description: "Tronbyt apps and more"
-    url: /projects/tronbyt/
+    description: "fldigi tools and Tronbyt apps"
+    url: /projects/
 
   - title: "Bio"
     description: "About Brian"

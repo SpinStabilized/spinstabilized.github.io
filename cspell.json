@@ -8,7 +8,8 @@
     "setext", "APRS", "digipeater", "Icom", "EFHW", "Yaesu", "ARRL",
     "Callsign", "POTA", "Winlink", "NOAA", "RTTY", "Feld", "BPSK",
     "DXMAX", "Kenwood", "Skywarn", "piezo", "photoresistor",
-    "Adafruit", "sparkfun", "Digi", "datasheet"
+    "Adafruit", "sparkfun", "Digi", "datasheet",
+    "fltools", "flrig", "AFSK"
   ],
   "ignorePaths": [
     "_site/**", "vendor/**", "Gemfile.lock"

@@ -24,6 +24,9 @@ markdown: kramdown
 # Theme settings
 theme: minimal-mistakes-jekyll
 minimal_mistakes_skin: "dark"
+logo: "/assets/images/logo-small.svg"
+og_image: "/assets/images/social-preview.png"
+og_image_alt: "Brian McLaughlin, N3BMC, with crossed RTTY tuning ellipses"
 
 plugins:
   - jekyll-feed

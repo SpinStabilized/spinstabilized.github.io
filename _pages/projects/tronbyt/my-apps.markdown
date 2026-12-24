@@ -9,15 +9,15 @@ feature_row:
     alt: "Earthquake Map"
     title: "Earthquake Map"
     excerpt: "A display of earthquakes and seismic events with filters for magnitude, time, and types."
-    url: "projects/tronbyt/earthquakemap/"
-    btn_label: "Read More"
+    url: "https://github.com/SpinStabilized/tidbyt-earthquakemap"
+    btn_label: "View on GitHub"
     btn_class: "btn--small btn--primary"
   - image_path: /assets/images/bandwatch_bands.gif
-    alt: "Bandwatch"
-    title: "Bandwatch"
+    alt: "BandWatch"
+    title: "BandWatch"
     excerpt: "Display HF amateur radio band conditions from N0NBH, or current space weather from NOAA SWPC."
-    url: "projects/tronbyt/bandwatch/"
-    btn_label: "Read More"
+    url: "https://github.com/SpinStabilized/tronbyt-bandwatch"
+    btn_label: "View on GitHub"
     btn_class: "btn--small btn--primary"
 tags: [tronbyt]
 ---
